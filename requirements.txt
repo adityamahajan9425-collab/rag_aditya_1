@@ -1,0 +1,33 @@
+# ══════════════════════════════════════════════════════════════
+# ISRO / NASA Mission Brief — RAG Pipeline
+# Requirements  |  SISTec Gandhi Nagar Workshop
+# ══════════════════════════════════════════════════════════════
+# Install all:
+#   pip install -r requirements.txt
+
+# ── Core LangChain ──────────────────────────────────────────
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+
+# ── LLM Backend (choose one) ────────────────────────────────
+langchain-anthropic>=0.1.15        # Anthropic Claude (recommended)
+# langchain-openai>=0.1.0          # OpenAI GPT-4 (alternative)
+# ollama                           # Local Ollama (free, offline)
+
+# ── Embeddings ──────────────────────────────────────────────
+sentence-transformers>=2.7.0       # HuggingFace embeddings
+torch>=2.0.0                       # Required by sentence-transformers
+
+# ── Vector Store ────────────────────────────────────────────
+faiss-cpu>=1.8.0                   # Local FAISS (no server needed)
+# faiss-gpu                        # GPU version (optional)
+
+# ── Document Loading ────────────────────────────────────────
+pypdf>=4.0.0                       # PDF support
+beautifulsoup4>=4.12.0             # Web scraping
+requests>=2.31.0                   # HTTP
+
+# ── Utilities ───────────────────────────────────────────────
+rich>=13.0.0                       # Pretty terminal output (optional)
+python-dotenv>=1.0.0               # Load .env API keys
